@@ -1,0 +1,1 @@
+https://github.com/MustardChef/WSABuilds/releases/download/Windows_10_2407.40000.0.0_LTS_5/WSA_2407.40000.0.0_x64_Release-Nightly-with-magisk-895b5f6c.28003.-canary-GApps-13.0-NoAmazon_Windows_10.7z
